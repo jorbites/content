@@ -24,3 +24,23 @@ The voting will take place in different phases on our Instagram account on Decem
 The creator of the winning recipe will receive an exclusive Christmas winner badge on their Jorbites profile. The winner will be announced in this event post after the community vote.
 
 Good luck to all participants, and may the best recipe win! Merry cooking and happy holidays! 🎅🎁
+
+---
+
+## 🎄 Hall of Fame: 2026 Edition 🏆
+
+The 2026 edition brought festive spirit and incredible holiday cooking to Jorbites! Here are the winning recipe and all participating creations from the [christmas contest 2026 list](https://jorbites.com/lists/6b2ce0fad48251b0c4f58c05):
+
+### 🥇 Winner
+
+- **[Carrilleras al Pedro Ximénez](https://jorbites.com/recipes/6b27e842fb80687e2be75c63)** by **Pilar M.**
+  Melt-in-your-mouth pork cheeks slow-cooked in a rich Pedro Ximénez wine sauce with vegetables and served with sautéed potatoes—even better made a couple of days ahead for the holidays. The 2026 Christmas Contest champion!
+
+### 🍴 Participating Recipes
+
+- **[Zarzuela de pescado y marisco](https://jorbites.com/recipes/6b2e53b379956da120969c14)** by **Silvia Valiente vazquez**
+- **[Caldereta de cordero castellana](https://jorbites.com/recipes/6b300aca25976a6149f5dd76)** by **Silvia Valiente vazquez**
+- **[🍎🍎Recepta de rellom de porc](https://jorbites.com/recipes/6b312960fcc9eb1f7603f114)** by **receptesexpress**
+- **[CREMA DE GAMBONES Y ALMENDRA](https://jorbites.com/recipes/6b319df611e158b149cc16fb)** by **Pilar M.**
+
+View the full collection here: [christmas contest 2026](https://jorbites.com/lists/6b2ce0fad48251b0c4f58c05)
