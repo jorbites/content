@@ -24,3 +24,14 @@ La votació es durà a terme en diferents fases al nostre compte d'Instagram el 
 El creador de la recepta guanyadora rebrà una insígnia exclusiva de guanyador de Nadal al seu perfil de Jorbites. El guanyador serà anunciat en aquesta publicació de l'esdeveniment després de la votació de la comunitat.
 
 Molta sort a tots els participants i que guanyi la millor recepta! Bon cuinar i bones festes! 🎅🎁
+
+---
+
+## 🎄 Hall of Fame: Edició 2026 🏆
+
+L'edició del 2026 va omplir la taula d'esperit festiu i sabors nadalencs inoblidables! Enhorabona a la nostra guanyadora:
+
+### 🥇 Guanyadora
+
+- **[Carrilleras al Pedro Ximénez](https://jorbites.com/recipes/6b27e842fb80687e2be75c63)** per **Pilar M.**
+  Un plat que no falla: galtes de porc cuinades a foc lent amb salsa de vi Pedro Ximénez, tan tendres que es desfan soles, amb pastanagues i patates saltejades. Encara millor fetes amb dos o tres dies d'antelació per a les festes.

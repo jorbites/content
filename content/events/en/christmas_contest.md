@@ -24,3 +24,14 @@ The voting will take place in different phases on our Instagram account on Decem
 The creator of the winning recipe will receive an exclusive Christmas winner badge on their Jorbites profile. The winner will be announced in this event post after the community vote.
 
 Good luck to all participants, and may the best recipe win! Merry cooking and happy holidays! 🎅🎁
+
+---
+
+## 🎄 Hall of Fame: 2026 Edition 🏆
+
+The 2026 edition brought festive cheer and unforgettable holiday flavors to the table! Congratulations to our winner:
+
+### 🥇 Winner
+
+- **[Carrilleras al Pedro Ximénez](https://jorbites.com/recipes/6b27e842fb80687e2be75c63)** by **Pilar M.**
+  Melt-in-your-mouth slow-cooked pork cheeks in a rich Pedro Ximénez wine sauce, served with carrots and sautéed potatoes. Even better prepared two or three days ahead — a foolproof dish for the holidays!
