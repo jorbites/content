@@ -24,3 +24,14 @@ La votación se llevará a cabo en diferentes fases en nuestra cuenta de Instagr
 El creador de la receta ganadora recibirá una insignia exclusiva de ganador de Navidad en su perfil de Jorbites. El ganador será anunciado en esta publicación del evento después de la votación de la comunidad.
 
 ¡Mucha suerte a todos los participantes y que gane la mejor receta! ¡Feliz cocina y felices fiestas! 🎅🎁
+
+---
+
+## 🎄 Hall of Fame: Edición 2026 🏆
+
+¡La edición de 2026 llenó la mesa de espíritu festivo y sabores navideños inolvidables! Enhorabuena a nuestra ganadora:
+
+### 🥇 Ganadora
+
+- **[Carrilleras al Pedro Ximénez](https://jorbites.com/recipes/6b27e842fb80687e2be75c63)** por **Pilar M.**
+  Un plato que no falla: carrilleras de cerdo cocinadas a fuego lento en salsa de vino Pedro Ximénez, tan tiernas que se deshacen solas, con zanahorias y patatas salteadas. Aún mejor hechas con dos o tres días de antelación para las fiestas.
